@@ -1,7 +1,0 @@
-{
-  "Name": "TkVideoPlayer",
-  "Description": "A lightweight Tkinter video player with playback controls.",
-  "Category": "Media,Utilities",
-  "Entry": "player.py",
-  "Runtime": "python"
-}
