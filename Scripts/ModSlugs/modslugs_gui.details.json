@@ -1,5 +1,5 @@
 {
     "Name": "ModSlugs GUI",
-    "Description": "Open a Windows GUI to select a Minecraft mods folder and copy Modrinth slugs or filenames to the clipboard.",
+    "Description": "Persistent Windows GUI for selecting a Minecraft mods folder and copying Modrinth slugs or filenames to the clipboard.",
     "Category": "Minecraft,Utilities"
 }
